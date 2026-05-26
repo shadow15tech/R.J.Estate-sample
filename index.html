@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aura Estates | Premium Real Estate & Homes</title>
+    
+    <!-- Premium Fonts: Playfair Display for elegance, Outfit for modern UI -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&family=Playfair+Display:wght@400;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Real Estate Navbar -->
+    <nav id="navbar">
+        <div class="nav-container">
+            
+            <!-- Logo -->
+            <a href="#" class="logo">
+                <i class="fa-solid fa-building-shield logo-icon"></i>
+                R.J. <span class="logo-light">ESTATES</span>
+            </a>
+            
+            <!-- Navigation Links -->
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#properties">Featured Listings</a></li>
+                <li><a href="#neighborhoods">Neighborhoods</a></li>
+                <li><a href="#about">Our Agency</a></li>
+            </ul>
+
+            <!-- CTA Button -->
+            <a href="#contact" class="nav-cta">Schedule Viewing</a>
+
+            <!-- Mobile Hamburger -->
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+
+        </div>
+    </nav>
+
+    <!-- Page content will go here -->
+<!-- Real Estate Hero Slider Section (Images Only) -->
+    <header id="home" class="re-hero-slider">
+        <div class="re-slider-container">
+            
+            <!-- Slide 1 -->
+            <div class="re-slide">
+                <div class="re-slide-bg" style="background-image: url('https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1920&q=80');"></div>
+                <div class="re-slide-overlay"></div>
+                <div class="re-slide-content">
+                    <h2>Discover Your Dream Home</h2>
+                    <p>Explore the most exclusive luxury estates and modern architectural masterpieces.</p>
+                    <a href="#properties" class="btn-outline-light">View Collection</a>
+                </div>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="re-slide">
+                <div class="re-slide-bg" style="background-image: url('https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1920&q=80');"></div>
+                <div class="re-slide-overlay"></div>
+                <div class="re-slide-content">
+                    <h2>Elegance in Every Detail</h2>
+                    <p>Curated interiors designed for those who appreciate the finer things in life.</p>
+                    <a href="#properties" class="btn-outline-light">View Collection</a>
+                </div>
+            </div>
+
+            <!-- Slide 3 -->
+            <div class="re-slide">
+                <div class="re-slide-bg" style="background-image: url('https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1920&q=80');"></div>
+                <div class="re-slide-overlay"></div>
+                <div class="re-slide-content">
+                    <h2>Exclusive City Living</h2>
+                    <p>Breathtaking views and unparalleled amenities in prime locations.</p>
+                    <a href="#properties" class="btn-outline-light">View Collection</a>
+                </div>
+            </div>
+
+            <!-- Slide 4 -->
+            <div class="re-slide">
+                <div class="re-slide-bg" style="background-image: url('https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1920&q=80');"></div>
+                <div class="re-slide-overlay"></div>
+                <div class="re-slide-content">
+                    <h2>Unparalleled Serenity</h2>
+                    <p>Find your private sanctuary away from the hustle of the city.</p>
+                    <a href="#properties" class="btn-outline-light">View Collection</a>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Desktop Navigation Arrows -->
+        <button class="re-arrow re-prev-arrow"><i class="fa-solid fa-chevron-left"></i></button>
+        <button class="re-arrow re-next-arrow"><i class="fa-solid fa-chevron-right"></i></button>
+
+        <!-- Premium Slide Indicators -->
+        <div class="re-indicators">
+            <div class="re-dot active" data-index="0"></div>
+            <div class="re-dot" data-index="1"></div>
+            <div class="re-dot" data-index="2"></div>
+            <div class="re-dot" data-index="3"></div>
+        </div>
+    </header>
+
+    <!-- Featured Listings Section -->
+    <section id="properties" class="re-section">
+        <div class="re-container">
+            
+            <!-- Section Header -->
+            <div class="re-section-header reveal-on-scroll">
+                <span class="re-subtitle">Exclusive Portfolio</span>
+                <h2 class="re-title">Featured Listings</h2>
+                <div class="re-divider"></div>
+            </div>
+
+            <!-- Property Grid -->
+            <div class="property-grid">
+                
+                <!-- Property 1 -->
+                <div class="property-card reveal-on-scroll delay-1">
+                    <div class="prop-img-wrapper">
+                        <div class="prop-badge">Just Listed</div>
+                        <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Modern Villa in Beverly Hills">
+                        <div class="prop-overlay">
+                            <a href="#" class="btn-view-prop">View Details</a>
+                        </div>
+                    </div>
+                    <div class="prop-content">
+                        <div class="prop-price">$8,500,000</div>
+                        <h3 class="prop-address">1240 Bel Air Road, Los Angeles, CA</h3>
+                        
+                        <div class="prop-features">
+                            <div class="feature"><i class="fa-solid fa-bed"></i> 5 Beds</div>
+                            <div class="feature"><i class="fa-solid fa-bath"></i> 6 Baths</div>
+                            <div class="feature"><i class="fa-solid fa-vector-square"></i> 8,200 sqft</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Property 2 -->
+                <div class="property-card reveal-on-scroll delay-2">
+                    <div class="prop-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1512918728675-ed5a9ecdebfd?auto=format&fit=crop&w=800&q=80" alt="Penthouse in Manhattan">
+                        <div class="prop-overlay">
+                            <a href="#" class="btn-view-prop">View Details</a>
+                        </div>
+                    </div>
+                    <div class="prop-content">
+                        <div class="prop-price">$12,400,000</div>
+                        <h3 class="prop-address">432 Park Avenue, Penthouse 82, NY</h3>
+                        
+                        <div class="prop-features">
+                            <div class="feature"><i class="fa-solid fa-bed"></i> 4 Beds</div>
+                            <div class="feature"><i class="fa-solid fa-bath"></i> 4.5 Baths</div>
+                            <div class="feature"><i class="fa-solid fa-vector-square"></i> 5,100 sqft</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Property 3 -->
+                <div class="property-card reveal-on-scroll delay-3">
+                    <div class="prop-img-wrapper">
+                        <div class="prop-badge sold">Recently Sold</div>
+                        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80" alt="Beachfront Estate in Malibu">
+                        <div class="prop-overlay">
+                            <a href="#" class="btn-view-prop">View Details</a>
+                        </div>
+                    </div>
+                    <div class="prop-content">
+                        <div class="prop-price">$15,900,000</div>
+                        <h3 class="prop-address">22 Malibu Colony Rd, Malibu, CA</h3>
+                        
+                        <div class="prop-features">
+                            <div class="feature"><i class="fa-solid fa-bed"></i> 6 Beds</div>
+                            <div class="feature"><i class="fa-solid fa-bath"></i> 7 Baths</div>
+                            <div class="feature"><i class="fa-solid fa-vector-square"></i> 10,500 sqft</div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="re-section-footer reveal-on-scroll">
+                <a href="#" class="btn-primary-solid">View All Properties</a>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="neighborhoods" class="re-section bg-dark">
+        <div class="re-container">
+            
+            <div class="re-section-header reveal-on-scroll">
+                <span class="re-subtitle text-gold">Location is Everything</span>
+                <h2 class="re-title text-white">Explore Neighborhoods</h2>
+                <div class="re-divider"></div>
+            </div>
+
+            <div class="nh-gallery reveal-on-scroll delay-1">
+                
+                <div class="nh-card active-default">
+                    <div class="nh-bg" style="background-image: url('https://plus.unsplash.com/premium_photo-1681550093390-14477e7b196a?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D');"></div>
+                    <div class="nh-overlay"></div>
+                    
+                    <div class="nh-content">
+                        <div class="nh-title-wrap">
+                            <h3>Beverly Hills</h3>
+                            <span class="nh-state">California</span>
+                        </div>
+                        <div class="nh-details">
+                            <p>Iconic palm-lined streets, historic luxury estates, and world-class dining on Rodeo Drive. The pinnacle of West Coast exclusivity.</p>
+                            <a href="#" class="btn-nh-link">Explore Area <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="nh-card">
+                    <div class="nh-bg" style="background-image: url('https://images.unsplash.com/photo-1496442226666-8d4d0e62e6e9?auto=format&fit=crop&w=1000&q=80');"></div>
+                    <div class="nh-overlay"></div>
+                    
+                    <div class="nh-content">
+                        <div class="nh-title-wrap">
+                            <h3>Upper East Side</h3>
+                            <span class="nh-state">New York</span>
+                        </div>
+                        <div class="nh-details">
+                            <p>Classic pre-war architecture, sweeping Central Park views, and a legacy of cultural prestige in the heart of Manhattan.</p>
+                            <a href="#" class="btn-nh-link">Explore Area <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="nh-card">
+                    <div class="nh-bg" style="background-image: url('https://images.unsplash.com/photo-1597776089867-1fbc459af100?q=80&w=692&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D');"></div>
+                    <div class="nh-overlay"></div>
+                    
+                    <div class="nh-content">
+                        <div class="nh-title-wrap">
+                            <h3>Aspen</h3>
+                            <span class="nh-state">Colorado</span>
+                        </div>
+                        <div class="nh-details">
+                            <p>Breathtaking mountain vistas, exclusive ski-in/ski-out chalets, and a vibrant year-round alpine lifestyle.</p>
+                            <a href="#" class="btn-nh-link">Explore Area <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="nh-card">
+                    <div class="nh-bg" style="background-image: url('https://plus.unsplash.com/premium_photo-1697730215093-baeae8060bfe?q=80&w=1374&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D');"></div>
+                    <div class="nh-overlay"></div>
+                    
+                    <div class="nh-content">
+                        <div class="nh-title-wrap">
+                            <h3>Miami Beach</h3>
+                            <span class="nh-state">Florida</span>
+                        </div>
+                        <div class="nh-details">
+                            <p>Modern ultra-luxury waterfront villas, private boat docks, and vibrant oceanfront entertainment.</p>
+                            <a href="#" class="btn-nh-link">Explore Area <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+
+    <section id="about" class="re-section">
+        <div class="re-container">
+            
+            <div class="agency-wrapper">
+                
+                <div class="agency-visual reveal-on-scroll">
+                    <div class="agency-img-box">
+                        <img src="img/R.J.Estate.png" alt="Luxury Real Estate Office">
+                    </div>
+                    
+                    <div class="trust-badge">
+                        <div class="rating-number">4.9</div>
+                        <div class="rating-details">
+                            <div class="stars">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star-half-stroke"></i>
+                            </div>
+                            <span class="review-count">543 Verified Reviews</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="agency-content reveal-on-scroll delay-2">
+                    <span class="re-subtitle">Excellence in Real Estate</span>
+                    <h2 class="re-title">R.J. Estate Agency</h2>
+                    
+                    <p class="agency-bio">
+                        With a legacy built on trust and unparalleled market knowledge, we are your premier partners in navigating the real estate landscape. Whether you are looking for your dream home or a lucrative investment, our expertise ensures a seamless experience.
+                    </p>
+
+                    <div class="service-types">
+                        <div class="service-tag"><i class="fa-solid fa-house-chimney"></i> Buy</div>
+                        <div class="service-tag"><i class="fa-solid fa-key"></i> Rent</div>
+                        <div class="service-tag"><i class="fa-solid fa-handshake"></i> Sale</div>
+                    </div>
+
+                    <div class="agency-contact-info">
+                        <div class="info-row">
+                            <div class="info-icon"><i class="fa-solid fa-phone"></i></div>
+                            <div class="info-text">
+                                <strong>Direct Contact</strong>
+                                <a href="tel:+9193277 89171">+91 93277 89171</a>
+                            </div>
+                        </div>
+
+                        <div class="info-row">
+                            <div class="info-icon"><i class="fa-solid fa-location-dot"></i></div>
+                            <div class="info-text">
+                                <strong>Head Office</strong>
+                                <span>G-35, 1st floor, shalimar Complex, Mahalaxmi Five Rd, Paldi, Ahmedabad, Gujarat 380007</span>
+                            </div>
+                        </div>
+                    </div>
+
+                   <a href="https://wa.me/919327789171?text=Hi!%20I%20am%20interested%20in%20your%20real%20estate%20services.%20Can%20we%20connect?" target="_blank" class="btn-primary-solid mt-4">
+    Chat on WhatsApp <i class="fa-brands fa-whatsapp"></i>
+</a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action & Contact Section -->
+    <section id="contact" class="cta-section">
+        <!-- Dark premium background image -->
+        <div class="cta-bg" style="background-image: url('https://images.unsplash.com/photo-1600607687644-aac4c15cecb1?auto=format&fit=crop&w=1920&q=80');"></div>
+        <div class="cta-overlay"></div>
+
+        <div class="cta-container">
+            
+            <!-- Left Side: Contact Information -->
+            <div class="cta-info reveal-on-scroll">
+                <span class="re-subtitle text-gold">Get In Touch</span>
+                <h2 class="re-title text-white">Start Your Real Estate Journey</h2>
+                <p class="cta-desc">
+                    Ready to buy, rent, or sell? Connect with the experts at R.J. Estate Agency. Drop by our office or give us a call to schedule your exclusive consultation.
+                </p>
+
+                <div class="cta-contact-list">
+                    <!-- Phone -->
+                    <div class="cta-item">
+                        <div class="cta-icon"><i class="fa-solid fa-phone"></i></div>
+                        <div class="cta-text">
+                            <span>Call Us Directly</span>
+                            <a href="tel:+9193277 89171">+91 93277 89171</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Location -->
+                    <div class="cta-item">
+                        <div class="cta-icon"><i class="fa-solid fa-location-dot"></i></div>
+                        <div class="cta-text">
+                            <span>Visit Our Office</span>
+                            <p>G-35, 1st floor, shalimar Complex, Mahalaxmi Five Rd, Paldi, Ahmedabad, Gujarat 380007
+</p>
+                        </div>
+                    </div>
+
+                    <!-- Email -->
+                    <div class="cta-item">
+                        <div class="cta-icon"><i class="fa-solid fa-envelope"></i></div>
+                        <div class="cta-text">
+                            <span>Email Us</span>
+                            <a href="mailto:info@rbestate.com">info@rjestate.com</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Side: Inquiry Form (Frosted Glass) -->
+            <div class="cta-form-wrapper reveal-on-scroll delay-2">
+                <h3>Request a Consultation</h3>
+                <form class="luxury-form" action="#" method="POST">
+                    
+                    <div class="form-group">
+                        <label>Full Name</label>
+                        <input type="text" placeholder="John Doe" required>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Phone Number</label>
+                            <input type="tel" placeholder="+91" required>
+                        </div>
+                        <div class="form-group">
+                            <label>I'm looking to...</label>
+                            <select required>
+                                <option value="" disabled selected>Select an option</option>
+                                <option value="buy">Buy a Property</option>
+                                <option value="rent">Rent a Property</option>
+                                <option value="sell">Sell my Property</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Message (Optional)</label>
+                        <textarea rows="3" placeholder="Tell us about your requirements..."></textarea>
+                    </div>
+
+                    <button type="submit" class="btn-submit-gold">Send Inquiry <i class="fa-solid fa-paper-plane"></i></button>
+                </form>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Premium Real Estate Footer -->
+    <footer class="re-footer">
+        <div class="footer-container reveal-on-scroll">
+            
+            <div class="footer-grid">
+                
+                <!-- Column 1: Brand & Socials -->
+                <div class="footer-brand">
+                    <a href="#" class="footer-logo">
+                        <i class="fa-solid fa-building-shield"></i>
+                        R.J. ESTATE <span class="logo-light">AGENCY</span>
+                    </a>
+                    <p class="footer-bio">
+                        Your trusted partner in luxury real estate. We specialize in curating exceptional properties and delivering a seamless buying, renting, and selling experience.
+                    </p>
+                    <div class="footer-socials">
+                        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                    </div>
+                </div>
+
+                <!-- Column 2: Quick Links (More Info) -->
+                <div class="footer-links">
+                    <h4 class="footer-heading">More Information</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#properties">Featured Listings</a></li>
+                        <li><a href="#neighborhoods">Neighborhood Guides</a></li>
+                        <li><a href="#about">About The Agency</a></li>
+                        <li><a href="#contact">Contact Us</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 3: Contact & Location -->
+                <div class="footer-contact">
+                    <h4 class="footer-heading">Contact Details</h4>
+                    <ul class="contact-list">
+                        <li>
+                            <i class="fa-solid fa-location-dot"></i>
+                            <span>G-35, 1st floor, shalimar Complex, Mahalaxmi Five Rd, Paldi, Ahmedabad, Gujarat 380007
+</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-phone"></i>
+                            <a href="tel:+9193277 89171">+91 93277 89171</a>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-envelope"></i>
+                            <a href="mailto:info@rjestate.com">info@rjestate.com</a>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Footer Bottom: Copyright & Agency Credit -->
+        <div class="footer-bottom">
+            <div class="footer-bottom-container">
+                <p>&copy; 2026 R.J. Estate Agency. All Rights Reserved.</p>
+                
+                <p class="agency-credit">
+                    Designed & Developed by <a href="https://shadow15.in/" target="_blank" class="shadow-link">Shadow15</a>
+                </p>
+
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a>
+                    <span class="divider">|</span>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
